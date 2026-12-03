@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 483,
-    "timeDay": 395,
-    "timeWeek": 389,
-    "timeMonth": 435,
-    "timeYear": 444,
+    "timeDay": 474,
+    "timeWeek": 410,
+    "timeMonth": 438,
+    "timeYear": 445,
     "dailyMinutesDown": {
       "2025-12-05": 27,
       "2026-03-27": 29
@@ -31,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 2618,
-    "timeDay": 3138,
-    "timeWeek": 2708,
-    "timeMonth": 2510,
-    "timeYear": 3088,
+    "time": 2621,
+    "timeDay": 3074,
+    "timeWeek": 2746,
+    "timeMonth": 2526,
+    "timeYear": 3087,
     "dailyMinutesDown": {
       "2026-07-04": 82
     }
@@ -51,11 +51,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 1069,
-    "timeDay": 999,
-    "timeWeek": 1185,
-    "timeMonth": 1218,
-    "timeYear": 1113,
+    "time": 1070,
+    "timeDay": 1170,
+    "timeWeek": 1205,
+    "timeMonth": 1222,
+    "timeYear": 1114,
     "dailyMinutesDown": {
       "2026-06-06": 29,
       "2026-08-28": 239
@@ -73,9 +73,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 595,
-    "timeDay": 446,
-    "timeWeek": 562,
-    "timeMonth": 565,
+    "timeDay": 533,
+    "timeWeek": 569,
+    "timeMonth": 567,
     "timeYear": 580,
     "dailyMinutesDown": {
       "2026-06-06": 21,
@@ -94,9 +94,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 192,
-    "timeDay": 137,
-    "timeWeek": 189,
-    "timeMonth": 195,
+    "timeDay": 192,
+    "timeWeek": 196,
+    "timeMonth": 197,
     "timeYear": 192,
     "dailyMinutesDown": {}
   },
@@ -112,12 +112,52 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 568,
-    "timeDay": 446,
+    "timeDay": 513,
     "timeWeek": 583,
     "timeMonth": 562,
     "timeYear": 568,
     "dailyMinutesDown": {
       "2026-08-28": 225
+    }
+  },
+  {
+    "name": "BNP Portal",
+    "url": "$BNP_URL",
+    "icon": "https://icons.duckduckgo.com/ip3/null.ico",
+    "slug": "bnp-portal",
+    "status": "down",
+    "uptime": "22.97%",
+    "uptimeDay": "22.97%",
+    "uptimeWeek": "22.97%",
+    "uptimeMonth": "22.97%",
+    "uptimeYear": "22.97%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {
+      "2026-12-03": 1
+    }
+  },
+  {
+    "name": "BNP API",
+    "url": "$BNP_API_URL",
+    "icon": "https://icons.duckduckgo.com/ip3/null.ico",
+    "slug": "bnp-api",
+    "status": "down",
+    "uptime": "29.92%",
+    "uptimeDay": "29.92%",
+    "uptimeWeek": "29.92%",
+    "uptimeMonth": "29.92%",
+    "uptimeYear": "29.92%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {
+      "2026-12-03": 0
     }
   }
 ]
