@@ -15,6 +15,13 @@ sites:
     url: https://support.sentrybay.com
   - name: "Mobile"
     url: https://mobile.sentrybay.com
+  - name: "BNP Portal"
+    url: $BNP_URL
+  - name: "BNP API"
+    method: POST
+    url: $BNP_API_URL
+    headers:
+      - "origin: $BNP_URL"
 #  - name: Google
 #    url: https://www.google.com
 #  - name: Wikipedia
